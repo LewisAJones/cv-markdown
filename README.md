@@ -1,5 +1,5 @@
 <div class="affiliation">
-<b>NERC Independent Research Fellow</b><br>Department of Earth Sciences<br>University College London, London, UK
+<b>Principal Researcher</b><br>Science Group<br>Natural History Museum, London, UK
 </div>
 
 # Dr Lewis A. Jones
