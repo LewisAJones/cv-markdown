@@ -1,13 +1,45 @@
 <!DOCTYPE html>
-<title>Curriculum Vitae</title>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/casualwriter/casual-markdown/dist/casual-markdown.css">
-<script src="https://cdn.jsdelivr.net/gh/casualwriter/casual-markdown/dist/casual-markdown.js"></script>
-<style>  
-  body { font-size: 12px; line-height:1.5; margin: auto; padding:0px; max-width:1024px; display:none; FONT-FAMILY:"Segoe UI",ARIAL; }
-  h1  { font-size:200%; padding:16px; border:1px solid lightgrey; BACKGROUND:#f0f0f0; }
-  h2  { border-bottom:1px solid grey; padding:2px }
-  a { color:#2F6E79; font-weight:bold; text-decoration:none }
+<title>Lewis A. Jones – Curriculum Vitae</title>
+<meta name="author" content="Lewis A. Jones">
+<meta name="description" content="Curriculum vitae of Dr Lewis A. Jones, NERC Independent Research Fellow in palaeobiology at University College London.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=block">
+<style>
+  :root { --accent: #2F6E79; --rule: #9a9a9a; --muted: #555; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+    font-size: 14px; line-height: 1.45; color: #1a1a1a; background: #fff;
+    max-width: 1024px; margin: 0 auto; padding: 16px;
+  }
+  h1 { font-size: 200%; margin: 0 0 12px; padding: 16px; border: 1px solid lightgrey; background: #f0f0f0; }
+  h2 { font-size: 135%; margin: 22px 0 10px; padding: 2px 0; border-bottom: 1px solid var(--rule); }
+  h3 { font-size: 110%; margin: 16px 0 8px; }
+  p  { margin: 0 0 9px; }
+  ol, ul { margin: 0 0 9px; padding-left: 24px; }
+  li { margin-bottom: 5px; }
+  a { color: var(--accent); font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
+  a:hover { text-decoration: underline; }
+  .affiliation { float: right; text-align: right; padding: 10px 16px; line-height: 1.4; }
+  .pdf-link { text-align: right; margin: 0 0 8px; font-size: 90%; }
+  @media (max-width: 640px) {
+    .affiliation { float: none; text-align: left; padding: 0 0 8px; }
+  }
+  @media print {
+    @page { size: A4; margin: 14mm 14mm 16mm; }
+    @page { @bottom-center { content: "Lewis A. Jones – Curriculum Vitae – page " counter(page) " of " counter(pages); font-family: "Source Sans 3", Arial, sans-serif; font-size: 8pt; color: #666; } }
+    body { font-size: 9.5pt; max-width: none; padding: 0; }
+    .pdf-link { display: none; }
+    h2, h3 { break-after: avoid; page-break-after: avoid; }
+    p, li { break-inside: avoid; page-break-inside: avoid; }
+    a { overflow-wrap: break-word; }
+  }
 </style>
-<body onload="document.body.innerHTML=md.html(document.body.innerHTML); document.body.style.display='block';">
-
+</head>
+<body>
+<p class="pdf-link"><a href="cv.pdf">Download PDF</a></p>
