@@ -112,7 +112,7 @@ Visiting researcher in the Conservation Palaeobiology and Historical Ecology Lab
 
 1. **Lewis A. Jones** (2020). On the detectability of latitudinal biodiversity gradients in deep time. PhD thesis. Imperial College London. Supervisors: Prof. Philip D. Mannion and Prof. Peter A. Allison. DOI: [10.25560/100239](https://doi.org/10.25560/100239).
 
-1. **Lewis A. Jones** (2015). The end-Triassic mass extinction. An investigation of the British geological record: testing for the role of volcanism and ocean anoxia. Master's thesis. University of Hull. Supervisor: Prof. David P.G. Bond.
+1. **Lewis A. Jones** (2015). The end-Triassic mass extinction. An investigation of the British geological record: testing for the role of volcanism and ocean anoxia. Master's thesis. University of Hull. Supervisor: Prof. David P. G. Bond.
 
 ### Other works
 
