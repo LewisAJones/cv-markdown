@@ -1,0 +1,28 @@
+# Checks the links in the CV. Runs on pull requests, on pushes that change the CV,
+# and monthly to catch links that break over time. It never blocks the build.
+name: Check links
+
+on:
+  pull_request:
+    paths: ["README.md"]
+  push:
+    branches: ["main"]
+    paths: ["README.md"]
+  schedule:
+    - cron: "17 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --max-retries 3 --accept 200,206,403,429 README.md
+          fail: true
