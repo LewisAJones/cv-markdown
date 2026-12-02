@@ -29,7 +29,10 @@ Leeds University Officer Training Corps, Leeds, UK
 
 ## Employment
 
-**NERC Independent Research Fellow** (2024&ndash;present)  
+**Principal Researcher** (2026&ndash;present)  
+Science Group, Natural History Museum, London, UK
+
+**Senior Research Fellow** (2024&ndash;2026)  
 Department of Earth Sciences, University College London, London, UK
 
 **Juan de la Cierva Postdoctoral Research Fellow** (2023&ndash;2024)  
