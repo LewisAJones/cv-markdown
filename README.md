@@ -528,7 +528,7 @@ Fire safety and warden
 Active-bystander
 
 **Driving**  
-Full EU driving licence
+Full UK driving licence
 
 ## Memberships
 
