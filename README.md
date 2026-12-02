@@ -64,7 +64,7 @@ Visiting researcher in the Conservation Palaeobiology and Historical Ecology Lab
 
 ### **Peer-reviewed publications**
 
-1. **Lewis A. Jones**, Danijela Dimitrijevi&cacute;, Markus Aretz, Francesca R. Bosellini, Juan C. Braga, Clara Diaz, Elizabeth Dowding, Kenneth Johnson, Wolfgang Kiessling, Bernard Lathuili&egrave;re, Anna Merkel, Kyle Morgan, Michele Morsilli, John M. Pandolfi, Miko&#322;aj K. Zapalski, Nadia Santodomingo (2026, In Press). Mesophotic refugia for reef corals under past climatic changes. *Nature Communications*.  
+1. **Lewis A. Jones**, Danijela Dimitrijevi&cacute;, Markus Aretz, Francesca R. Bosellini, Juan C. Braga, Clara Diaz, Elizabeth Dowding, Kenneth Johnson, Wolfgang Kiessling, Bernard Lathuili&egrave;re, Anna Merkel, Kyle Morgan, Michele Morsilli, John M. Pandolfi, Miko&#322;aj K. Zapalski, Nadia Santodomingo (2026). Mesophotic refugia for reef corals under past climatic changes. *Nature Communications*.  DOI: [10.1038/s41467-026-79769-y](https://doi.org/10.1038/s41467-026-79769-y).
 
 1. Die Wen, **Lewis A. Jones**, Junxuan Fan, Philip D. Mannion (2026). Climate state controls the strength of the latitudinal diversity gradient. *Proceedings of the Royal Society B* 293, 20261490. DOI: [10.1098/rspb.2026.1490](https://doi.org/10.1098/rspb.2026.1490).
 
@@ -209,6 +209,10 @@ Awarded for best Master's thesis, University of Hull, Hull, UK
 Value: 50 GBP
 
 ## Invited presentations
+
+**IFCRS 5<sup>th</sup> Early Career Researcher Symposium** (2026)  
+International Fossil Coral and Reef Society, Online  
+Talk: Invited speaker for careers panel
 
 **Department of Earth Sciences, University College London, London, UK** (2025)  
 Talk: Open Science, Software, and Coding
