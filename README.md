@@ -242,6 +242,10 @@ Talk: Ecological modelling in Geosciences
 
 ## Selected conference presentations
 
+**7<sup>th</sup> International Palaeontological Congress** (Cape Town, South Africa, 2026)  
+Poster: palaeoverse: a community-driven R package to support palaeobiological analyses  
+Poster: rmacrostrat: an R package for retrieving data from the Macrostrat geological database
+
 **16<sup>th</sup> International Coral Reef Symposium** (Auckland, New Zealand, 2026)  
 Talk: The EDiTH Project: Elucidating diversity dynamics in Cenozoic marine tropical hotspots  
 Poster: Morphological traits as proxies of fossil coral photosymbiotic state  
@@ -399,6 +403,9 @@ Research Software Engineer, Palaeoverse
 Project: Converting Users to Contributors: Enabling Sustainable Maintenance and Development of Palaeoverse
 
 ## Teaching and pastoral care
+
+**R for Palaeobiologists: preparing and exploring fossil data for analysis with the palaeoverse R package** (2026)  
+7<sup>th</sup> International Palaeontological Congress, Cape Town, South Africa
 
 **Guest Lecturer** (2024&ndash;present)  
 Department of Earth Sciences, University College London, London, UK
